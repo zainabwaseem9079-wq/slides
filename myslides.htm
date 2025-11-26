@@ -1,0 +1,36 @@
+<html>
+    <body>
+        <section>
+        <img class="myslides" src="https://hips.hearstapps.com/hmg-prod/images/its-good-to-be-green-ss-main-1487259919.jpg?resize=980:*" alt="pic.jpg" height="500px">
+        <img class="myslides" src="https://tse4.mm.bing.net/th/id/OIP.SL7tdKs5OxbR7geJzmoPRwHaCA?w=925&h=250&rs=1&pid=ImgDetMain&o=7&rm=3" alt="pic1.jpg" height="200px">
+        </section>
+        <script>
+            var myindex= 0;
+            carousel();
+            function carousel() {
+                var i;
+                var x = document.getElementsByClassName(myslides);
+                for (
+                    i = 0; i < x.length; i++
+                ) 
+                {
+                    x[i].style.display = "none";
+                }
+                myindex++;
+                if (
+                    myindex>x.length
+                        )
+                {
+                    myindex=1
+                }
+                x[
+                    myindex - 1
+                ]
+                    .style.display = "block";
+                setTimeout(
+                    carousel, 3000
+                );
+            }
+        </script>
+    </body>
+</html>
